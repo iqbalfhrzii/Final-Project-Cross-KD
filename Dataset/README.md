@@ -6,7 +6,7 @@ Direktori ini menyimpan konfigurasi dan panduan penyiapan **Road Damage Dataset 
 
 ## Tautan Unduh Dataset Lengkap
 
-Karena ukuran dataset penuh mencapai **13,5 GB** (melebihi batas penyimpanan standar repositori GitHub), dataset lengkap yang telah diproses dan siap latih dapat diunduh melalui Google Drive resmi penelitian berikut:
+Karena ukuran dataset penuh mencapai **13,5 GB** (melebihi batas penyimpanan standar repositori GitHub), dataset lengkap yang telah diproses dan siap latih dapat diunduh melalui Kaggle penelitian berikut:
 
 **[Unduh Dataset RDD2022 Lengkap di Kaggle](https://www.kaggle.com/datasets/iqbalfahrozi/rdd-2022-augmented)**
 
